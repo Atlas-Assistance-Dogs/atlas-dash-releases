@@ -13,9 +13,8 @@ On that page, look under **Assets** (click the arrow if it's folded) and downloa
 
 ## Windows
 
-1. If you have version 1.8.2 or older installed, uninstall it first: open **Settings → Apps → Installed apps**, find **atlas-dash**, and choose **Uninstall**. You only need to do this once.
-2. Double-click the downloaded `.msi` and follow the prompts. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
-3. Open **Atlas Dash** from the Start menu. To keep it handy, right-click its icon in the taskbar and choose **Pin to taskbar**.
+1. Double-click the downloaded `.msi` and follow the prompts. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
+2. Open **Atlas Dash** from the Start menu. To keep it handy, right-click its icon in the taskbar and choose **Pin to taskbar**.
 
 ## Mac
 
